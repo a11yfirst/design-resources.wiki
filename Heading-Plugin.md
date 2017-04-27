@@ -82,7 +82,9 @@ The block of text defined by the cursor location is converted to a heading eleme
 #### User Actions
 * Position cursor at the beginning or end of, or within, a heading block.
 * Select `Heading` menu button: menu is displayed (see Menu — Behavior)
-* Select `Remove format` from menu
+* Select one of the following in the menu:
+  * The checked `Level n` item, i.e., the item that corresponds to the level of the heading defined by the cursor position
+  * `Remove format`
 
 #### Result
 The block of text defined by the cursor location is converted from a heading element to a plain paragraph.

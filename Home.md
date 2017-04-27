@@ -10,7 +10,7 @@ These three plugins are a package, i.e., their functionalities complement each o
 
 The Heading plugin serves as the introduction to the a11yfirst plugins. It is rendered as a menu button located at the top left in the editor toolbar.
 
-[[Heading plugin specification | heading]]
+[[Heading plugin specification | Heading Plugin]]
 
 ### Block Format
 

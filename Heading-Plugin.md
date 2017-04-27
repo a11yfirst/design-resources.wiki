@@ -1,7 +1,13 @@
 # Heading Plugin
 
 ## Overview
-The Heading plugin is rendered as a menu button and allows a user to either insert or convert an existing text block as a heading element, or conversely to convert an existing heading element to a plain paragraph. It also provides help documentation on working with headings.
+The Heading plugin is rendered as a menu button and its menu provides the following items:
+
+* `Level n`: allows the user to insert or toggle a heading element. When the cursor is positioned on an empty line it inserts a new heading element block. When the cursor is positioned within (or at the beginning or end of) an existing text block, allows the user to toggle the text block to a heading element, or to remove the heading format from an existing heading.
+
+* `Remove format`: enabled only when the cursor is positioned on an existing heading; allows the user to remove the heading format from the text block that corresponds to the cursor position.
+
+* `Help`: provides help documentation on working with headings.
 
 ## Accessibility Requirement
 Heading levels should convey consistent structure in the document. In other words, heading levels should be incremental and should not be skipped. 

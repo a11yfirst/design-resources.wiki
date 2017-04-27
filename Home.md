@@ -1,4 +1,4 @@
-This wiki contains the design specifications for the CKEditor plugins we are developing. These are divided into the following categories: Block / Inline Plugins, Object Plugins and the Accessibility Checker.
+This wiki contains the design specifications for the CKEditor plugins we are developing. These are divided into the following categories: Block / Inline Plugins, Object Plugins and the A11y Checker.
 
 ## Block / Inline Plugins
 

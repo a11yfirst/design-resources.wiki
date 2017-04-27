@@ -1,0 +1,27 @@
+## Overview
+
+The Link plugin will utilize the built-in user interface components that CKEditor provides for links.
+
+Specifically, the A11y First toolbar will include three buttons relating to links:
+
+1. Link: insert or convert selected text to link
+1. Unlink: convert selected link to non-link text
+1. Anchor: insert or convert selected text to in-page anchor
+
+## Missing functionality
+
+By default, CKEditor allows the user to create a link with an empty Display Text field. When this occurs, CKEditor uses the URL specified for the link as the Display Text.
+
+The modification we are proposing is to check for an empty Display Text field in the Link dialog, and when detected, warn the user with a Warning dialog that contains the following:
+
+* Title: `Link: Warning`
+* Message: `The Display Text input field for the link is empty.`
+* Radio button (1 of 2): `Add text to input field`
+* Radio button (2 of 2): `Use URL as display text`
+* `OK` button
+
+### Warning dialog functionality
+1. When the user chooses `Add text to input field` and selects `OK`, the focus is placed in the `Display Text` input field of the `Link` dialog, allowing the user to add text for the link.
+1. When the user chooses `Use URL as display text` and selects `OK`, the URL is copied into the `Display Text` input field of the `Link` dialog, and the dialog is closed.
+
+Note: CKEditor has an Advanced tab in its Link dialog that we will not use.

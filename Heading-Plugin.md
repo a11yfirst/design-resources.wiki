@@ -12,7 +12,7 @@ The Heading plugin is rendered as a menu button with a menu that provides the fo
 
 * `Help`: provides help documentation on working with headings.
 
-## Accessibility Requirement
+## Accessibility Requirements
 Heading levels should convey consistent structure in the document according to the following rules:
 1. The level of the first heading should be the highest level permitted in the document.
 1. If the highest level permitted is Level 1, there should typically be only one heading of that level.

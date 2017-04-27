@@ -10,7 +10,7 @@ The Heading plugin is rendered as a menu button with a menu that provides the fo
       * If the menu item that corresponds to the current level of the heading (denoted by a check mark) is selected, removes the heading format;
       * Otherwise, changes the level of the heading element to the chosen level.
 
-* `Remove format`: enabled only when the cursor is positioned on an existing heading; allows the user to remove the heading format from the text block that corresponds to the cursor position.
+* `Remove format`: enabled only when the cursor is positioned on an existing heading element. Removes the heading format from the text block that corresponds to the cursor position.
 
 * `Help`: provides help documentation on working with headings.
 

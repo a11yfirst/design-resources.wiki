@@ -2,11 +2,6 @@
 
 This plugin encapsulates various less-common block formats, as opposed to headings and lists.
 
-## To Do
-* Reach consensus on the functional pieces of this plugin: what are the menu items and what exactly will each one do?
-* Requirements for `Event`
-* Requirements for `Citation`
-
 ## UI Components
 
 ### Menu Button
@@ -46,3 +41,8 @@ This plugin encapsulates various less-common block formats, as opposed to headin
 ### Resources
 
 * [[Content Templates | http://ckeditor.com/addon/templates]]
+
+## To Do
+* Reach consensus on the functional pieces of this plugin: What are the menu items and what exactly will each one do?
+* Requirements for `Event`
+* Requirements for `Citation`

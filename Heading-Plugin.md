@@ -1,5 +1,3 @@
-# Heading Plugin
-
 ## Overview
 The Heading plugin is rendered as a menu button with a menu that provides the following items:
 

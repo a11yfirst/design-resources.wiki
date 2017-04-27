@@ -1,6 +1,6 @@
-This wiki contains the design specifications for the CKEditor plugins we are developing. These are divided into two groups: Block/Inline Plugins and Object Plugins.
+This wiki contains the design specifications for the CKEditor plugins we are developing. These are divided into two groups: Block / Inline Plugins and Object Plugins.
 
-## Block/Inline Plugins
+## Block / Inline Plugins
 
 These three plugins are a package, i.e., their functionalities complement each other.
 

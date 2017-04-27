@@ -1,10 +1,11 @@
 ## Overview
 
-This plugin encapsulates various less-common block formats (as opposed to headings and lists) such as "Block quotation" and "Code snippet".
+This plugin encapsulates various less-common block formats, as opposed to headings and lists.
 
 ## To Do
-
 * Reach consensus on the functional pieces of this plugin: what are the menu items and what exactly will each one do?
+* Requirements for `Event`
+* Requirements for `Citation`
 
 ## UI Components
 

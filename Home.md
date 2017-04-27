@@ -1,6 +1,6 @@
-This wiki contains the design specifications for the CKEditor plugins we are developing. These are divided into two groups: Current and Future Plugins.
+This wiki contains the design specifications for the CKEditor plugins we are developing. These are divided into two groups: Block/Inline Plugins and Object Plugins.
 
-## Current Plugins
+## Block/Inline Plugins
 
 These three plugins are a package, i.e., their functionalities complement each other.
 
@@ -29,4 +29,10 @@ The styles contained in the menu are configurable from the HTML editor configura
 
 [[Inline Style plugin specification | Inline Style Plugin]]
 
+## Object Plugins
 
+These plugins add accessibility features to existing functional groups that exist in CKEditor, such as Link, Image and Table.
+
+### Link
+
+[[Link plugin specification | Link Plugin]]

@@ -1,7 +1,7 @@
 # Heading Plugin
 
 ## Overview
-The heading feature allows a user to either insert or convert an existing text block as a heading element, or conversely to convert an existing heading element to a plain paragraph. It also provides help documentation on working with headings.
+The Heading plugin is rendered as a menu button and allows a user to either insert or convert an existing text block as a heading element, or conversely to convert an existing heading element to a plain paragraph. It also provides help documentation on working with headings.
 
 ## Accessibility Requirement
 Heading levels should convey consistent structure in the document. In other words, heading levels should be incremental and should not be skipped. 

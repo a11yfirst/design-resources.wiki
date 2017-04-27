@@ -1,9 +1,14 @@
 # Heading Plugin
 
 ## Overview
-The Heading plugin is rendered as a menu button and its menu provides the following items:
+The Heading plugin is rendered as a menu button with a menu that provides the following items:
 
-* `Level n`: allows the user to insert or toggle a heading element. When the cursor is positioned on an empty line it inserts a new heading element block. When the cursor is positioned within (or at the beginning or end of) an existing text block, allows the user to toggle the text block to a heading element, or to remove the heading format from an existing heading.
+* `Level n`: allows the user to insert a new heading, convert an existing text block to a heading element, modify the level of an existing heading element or remove the heading format of an existing heading element.
+   * When the cursor is positioned on an empty line, inserts a new heading element of the chosen level.
+   * When the cursor is positioned on an existing text block that is not already a heading, converts it to a heading element of the chosen level.
+   * When the cursor is positioned on an existing heading element:
+      * If the menu item that corresponds to the current level of the heading (denoted by a check mark) is selected, removes the heading format;
+      * Otherwise, changes the level of the heading element to the chosen level.
 
 * `Remove format`: enabled only when the cursor is positioned on an existing heading; allows the user to remove the heading format from the text block that corresponds to the cursor position.
 

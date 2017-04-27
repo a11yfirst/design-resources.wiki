@@ -14,7 +14,7 @@ The Heading plugin is rendered as a menu button with a menu that provides the fo
 
 ## Accessibility Requirement
 Heading levels should convey consistent structure in the document according to the following rules:
-1. The first heading level should be the highest level permitted in the document.
+1. The level of the first heading should be the highest level permitted in the document.
 1. If the highest level permitted is Level 1, it should typically be used only once.
 1. Any subsequent heading should have either the same level, a higher level (if any exist and there are no restrictions on its use), or the next-lower level in relation to the heading that precedes it.
 

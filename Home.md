@@ -18,16 +18,16 @@ The Block Format plugin is a menu button that provides a menu with items that in
 * Block quotation
 * Code snippet
 
-[[Block Format plugin specification | blockformat]]
+[[Block Format plugin specification | Block Format Plugin]]
 
 ### Inline Style
 
-The Inline Style plugin is a "rich combo" button/menu with items that act upon highlighted text by changing their style attributes. Items include:
+The Inline Style plugin is a "rich combo" button/menu with items that allow the user to apply one or more styles to selected text in the document. Items include:
 * Strong
 * Emphasis
 * Marker
-The styles in the menu are configurable from the HTML config script.
+The styles contained in the menu are configurable from the HTML editor configuration script.
 
-[[Inline Style plugin specification | inlinestyle]]
+[[Inline Style plugin specification | Inline Style Plugin]]
 
 

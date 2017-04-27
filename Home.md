@@ -31,7 +31,7 @@ The styles contained in the menu are configurable from the HTML editor configura
 
 ## Object Plugins
 
-These plugins add accessibility features to existing functional groups that exist in CKEditor, such as Link, Image and Table.
+These plugins add accessibility features to existing functional groups or features that exist in CKEditor, such as Link, Image and Table.
 
 ### Link
 

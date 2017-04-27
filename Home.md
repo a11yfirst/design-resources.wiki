@@ -2,7 +2,7 @@ This wiki contains the design specifications for the CKEditor plugins we are dev
 
 ## Block / Inline Plugins
 
-These three plugins are a package, i.e., their functionalities complement each other.
+These three plugins are a package, i.e., their features complement each other.
 
 ### Heading
 

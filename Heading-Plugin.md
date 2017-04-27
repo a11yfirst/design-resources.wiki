@@ -95,3 +95,6 @@ The block of text defined by the cursor location is converted from a heading ele
 
 #### Result
 A dialog box is displayed that contains help documentation for the Heading feature.
+
+## To Do
+* Generalize the algorithm for getAvailableHeadings to account for various configuration options.

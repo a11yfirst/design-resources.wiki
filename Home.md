@@ -24,6 +24,7 @@ The Inline Style plugin is a "rich combo" button/menu with items that allow the 
 * Strong
 * Emphasis
 * Marker
+
 The styles contained in the menu are configurable from the HTML editor configuration script.
 
 [[Inline Style plugin specification | Inline Style Plugin]]

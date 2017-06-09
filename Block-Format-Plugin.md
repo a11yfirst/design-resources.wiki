@@ -28,15 +28,21 @@ This plugin encapsulates various less-common block formats, as opposed to headin
 
 ##### Code snippet
 * Use CKEditor functionality from [Code snippet](http://ckeditor.com/addon/codesnippet) plugin
+* This feature does not allow "Remove format" functionality
 
 ##### Event
-* Custom block format feature: use a "template"
-* Requires custom dialog to collect information
+* Custom feature: insert an HTML "snippet" with placeholder text
+* User will edit the document directly by replacing placeholder text with desired content
 
 ##### Citation
-* Custom block format feature: use a "template"
-* Requires custom dialog to collect information
+* Custom feature: insert an HTML "snippet" with placeholder text
+* User will edit the document directly by replacing placeholder text with desired content
 * Which styles for citations?
+
+#### Notes on Menu Items/Functionality
+* The custom features for this plugin, namely the Event and Citation menu items, will make use of a mechanism that borrows from the Custom Templates plugin.
+* The "snippet" of HTML that is inserted will be defined
+* HTML snippet will be defined in the `snippets` directory, in a file named `defaults.js`.
 
 ### Resources
 

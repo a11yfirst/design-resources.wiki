@@ -39,7 +39,7 @@ This plugin encapsulates various less-common block formats, as opposed to headin
 * User will edit the document directly by replacing placeholder text with desired content
 * Which styles for citations?
 
-#### Notes on Menu Items/Functionality
+#### Notes on Event and Citation custom features
 * The custom features for this plugin, namely the Event and Citation menu items, will make use of a mechanism that borrows from the Custom Templates plugin.
 * The "snippet" of HTML that is inserted will be defined
 * HTML snippet will be defined in the `snippets` directory, in a file named `defaults.js`.

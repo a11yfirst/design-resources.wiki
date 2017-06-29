@@ -30,3 +30,14 @@
 * menubutton
 * richcombo
 * removeformat
+
+### Build Process Using CKBuilder
+1. toolbar configuration?
+1. choose plugins
+   * toolbar
+   * a11yfirst plugin dependencies
+   * Accessibility Checker
+1. edit build result
+   * custom configuration: toolbar, a11yfirst plugins, acc. checker
+   * add a11yfirst plugins
+

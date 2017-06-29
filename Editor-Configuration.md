@@ -14,3 +14,14 @@
 * [Dropdown menu manager](http://ckeditor.com/addon/dropdownmenumanager)
 * [List Style](http://ckeditor.com/addon/liststyle)
 * [Panel Button](http://ckeditor.com/addon/panelbutton)
+
+### 4. A11yFirst plugins and their dependencies
+* a11yfirst
+   * none
+* blockformat
+   * a11yfirst
+   * blockquote
+   * codesnippet
+   * menubutton
+* heading
+* inlinestyle

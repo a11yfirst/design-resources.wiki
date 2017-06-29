@@ -24,4 +24,9 @@
    * codesnippet
    * menubutton
 * heading
+   * a11yfirst
+   * menubutton
 * inlinestyle
+   * a11yfirst
+   * richcombo
+   * removeformat

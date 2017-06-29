@@ -16,17 +16,17 @@
 * [Panel Button](http://ckeditor.com/addon/panelbutton)
 
 ### 4. A11yFirst plugins and their dependencies
+
+#### Plugins
 * a11yfirst
-   * none
 * blockformat
-   * a11yfirst
-   * blockquote
-   * codesnippet
-   * menubutton
 * heading
-   * a11yfirst
-   * menubutton
 * inlinestyle
-   * a11yfirst
-   * richcombo
-   * removeformat
+
+#### Dependencies
+* a11yfirst
+* blockquote
+* codesnippet
+* menubutton
+* richcombo
+* removeformat

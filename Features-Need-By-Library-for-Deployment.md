@@ -7,6 +7,10 @@
 * Format Features
   * Blockquote
   * Pre-formatted (pre)
+* Image ALT text checking
+  * Check document on insert for ALT text
+  * This is a plug-in that only allows editing of ALT text
+
 
 ## Nice To Have Features
 * List style options

@@ -16,7 +16,12 @@ This plug-in used the ```afterInsertHTML``` event to detect where an image eleme
 
 
 ## Verification dialog Box
-
+* 2 radio buttons
+  * Label 1: Image is decorative and does not need a text description
+  * Label 2 (checked): Image is informative and needs a text description 
+* Input Box
+* Cancel Button (no modifications to the IMG element)
+* OK Button (makes changes to the IMG element ALT text)
 
 
 

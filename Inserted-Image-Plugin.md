@@ -7,6 +7,16 @@ This plug-in used the ```afterInsertHTML``` event to detect where an image eleme
 1. if no warnings, then verify ALT attribute properly describes the inserted image
 
 ## Warning Dialog Box
+* 2 radio buttons
+  * Label 1: Image is decorative and does not need a text description
+  * Label 2: Image is informative and needs a text description
+* Input Box
+* Cancel Button (no modifications to the IMG element)
+* OK Button (makes changes to the IMG element ALT text)
+
+
+## Verification dialog Box
+
 
 
 

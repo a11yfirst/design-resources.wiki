@@ -11,7 +11,7 @@ This plug-in used the ```afterInsertHTML``` event to detect where an image eleme
 * 2 radio buttons
   * Label 1: Image is decorative and does not need a text description
   * Label 2: Image is informative and needs a text description
-* Input Box
+* Input Box for text description
 * Cancel Button (no modifications to the IMG element)
 * OK Button (makes changes to the IMG element ALT text)
 

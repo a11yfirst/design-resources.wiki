@@ -24,10 +24,15 @@ This plug-in used the ```afterInsertHTML``` event to detect where an image eleme
 * Radio button 1 selected
 
 ### Condition: ALT text is longer than 100 characters
-* Message:  Typically an image should be described in less than 100 characters, but there are some cases where 100 characters may not be enough to describe the image.  Verify that this image needs a description longer than 100 character, if not edit the description to be less than 100 characters.
-* Radio button 1 selected
+* Message:  Typically an image should be described in less than 100 characters, but there are some cases where 100 characters may not be enough to describe the image.  Choose between these options:
+  * The image does not need more than 100 characters for the text description and edit the text description to be less than 100 characters.
+  * Include the longer text description in the content of the page to make it available to all users and edit the text description to provide orientation to the content the image contains and reference the relative location of where the longer text description can be found (e.g longer description after the image).
+  * Verify that this image needs a text description longer than 100 characters
+* Radio button 2 selected
 
-
+### Condition: ALT text contains file name
+* Message:  The ALT text of an image should not contain a filename, edit the ALT text to provide a text describe of the image
+* Option 2 is selected
 
 ## Verification dialog Box
 * Message: Verify that the ALT text accurately describes the image

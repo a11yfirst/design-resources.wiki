@@ -1,13 +1,22 @@
 ## Must Have Features
-* Reduce list of special characters (Jemma will create a list)
-  * Remove letters and numbers 
-* Add paragraph justify 
+* Reduce list of special characters 
+  * Remove letters and numbers when English is the default language
+* Add paragraph justify toolbar buttons (add after block format button)
   * Left
   * Right 
   * Center
-* Format Features
-  * Blockquote
-  * Pre-formatted (pre)
+* Block Format Button
+  * Button Labeling
+     "Paragraph Format"
+  * Options
+    * Blockquote
+    * Pre-formatted (pre)
+    * Add "Normal text"
+* Heading Menu
+  * Issues
+    * People don't understand why H1 is disabled 
+  * Changes
+    * "Remove Format" -> "Normal Text"
 * Image ALT text checking
   * Check document on insert for ALT text
   * This is a plug-in that only allows editing of ALT text

@@ -19,7 +19,7 @@ This plugin encapsulates various less-common block formats, as opposed to headin
 * `Preformatted text`
 * `Normal Text`
 * `--------`
-* `A11yFirst Help`
+* `Help` (a11yFirst help plugin with paramter for block format)
 
 #### Behavior
 * If the current context is already formatted as one of the menu options, that menu item should be checked and the `Remove format` item should be enabled. Otherwise, the `Remove format` item should be disabled.

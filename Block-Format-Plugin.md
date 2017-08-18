@@ -4,19 +4,22 @@ This plugin encapsulates various less-common block formats, as opposed to headin
 
 ## UI Components
 
-### Menu Button
-* Label: `Block Format`
+### Block Style Menu Button
+* Label: `Format`
+* Other options for label:
+  * Block Format
+  * Format Block
+  * Paragraph Format
+  * Format
 
 ### Menu
 
 #### Menu items
 * `Block quotation`
-* `Code snippet`
-* `Event`
-* `Citation`
+* `Preformatted text`
+* `Normal Text`
 * `--------`
-* `Remove format`
-* `Help`
+* `A11yFirst Help`
 
 #### Behavior
 * If the current context is already formatted as one of the menu options, that menu item should be checked and the `Remove format` item should be enabled. Otherwise, the `Remove format` item should be disabled.

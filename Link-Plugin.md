@@ -15,9 +15,13 @@ By default, CKEditor allows the user to create a link with an empty Display Text
 The modification we are proposing is to check for an empty Display Text field in the Link dialog, and when detected, warn the user with a Warning dialog that contains the following:
 
 * Title: `Link: Warning`
-* Message: `The Display Text input field for the link is empty.`
+* Message: `The "Display Text" input field for the link is empty.`
 * Radio button (1 of 2): `Add text to input field`
-* Radio button (2 of 2): `Use URL as display text`
+* Radio button (2 of 2): `Use URL as display text (not recommended)`
+* Description of why URL as display text is not a good idea and example of good link text (use show/hide)
+  * Label options for button: "Why?", "More Information", "Why is this important"
+  * Search engine optimization
+  * Possibly include an audio clip of URL and versus good display text
 * `OK` button
 
 ### Warning dialog functionality

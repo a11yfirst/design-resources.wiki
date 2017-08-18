@@ -32,15 +32,15 @@ When the menu button is activated it displays a menu
 ### 2. Menu
 
 #### Menu items
-* `Level 1`
+* 'Level 1' or `Level 1 (Reserved for Document Title)` based on configuration
 * `Level 2`
 * `Level 3`
 * `Level 4`
 * `Level 5`
 * `Level 6`
+* `Normal text`
 * `-------`
-* `Remove format`
-* `Help`
+* `Help` (calls A11yFirst Help with param for headings)
 
 #### Behavior
 * When the menu button is activated, the menu it displays contains all possible heading levels (2 through 6) but only the available heading levels are enabled.

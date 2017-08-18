@@ -16,10 +16,10 @@ This plugin encapsulates various less-common block formats, as opposed to headin
 
 #### Menu items
 * `Block quotation`
-* `Preformatted text`
-* `Normal Text`
+* `Preformatted text` (PRE element)
+* `Normal Text`(P element)
 * `--------`
-* `Help` (a11yFirst help plugin with paramter for block format)
+* `Help` (a11yFirst help plugin with parameter for block format)
 
 #### Behavior
 * If the current context is already formatted as one of the menu options, that menu item should be checked and the `Remove format` item should be enabled. Otherwise, the `Remove format` item should be disabled.

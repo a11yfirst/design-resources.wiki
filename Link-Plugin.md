@@ -29,3 +29,7 @@ The modification we are proposing is to check for an empty Display Text field in
 1. When the user chooses `Use URL as display text` and selects `OK`, the URL is copied into the `Display Text` input field of the `Link` dialog, and the dialog is closed.
 
 Note: CKEditor has an Advanced tab in its Link dialog that we will not use.
+
+## Feedback from usability testing
+* People ignored
+* People thought there was going to be some "magical" fix when the selected the "improve" option

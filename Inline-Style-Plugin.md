@@ -5,3 +5,6 @@ This plugin does not require a lot of design work. It consists of a list of styl
 ## To Do
 
 * Decide the requirements for the list of styles: which styles and in what order?
+
+## Usability Feeback
+* Issue of "Remove Format" tooltip for the Tx Button

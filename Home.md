@@ -38,3 +38,9 @@ These plugins add accessibility features to existing functional groups or featur
 ### Link
 
 [[Link plugin specification | Link Plugin]]
+
+## Heading Usability Testing Feedback
+* People don't understand why some item grayed out
+* People are not finding the help dialog
+* Some people talked about document structure
+* So people associate this function with accessibility

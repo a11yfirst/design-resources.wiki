@@ -8,3 +8,4 @@ This plugin does not require a lot of design work. It consists of a list of styl
 
 ## Usability Feeback
 * Issue of "Remove Format" tooltip for the Tx Button
+* Moving the Tx button away from the Bold and Italic buttons

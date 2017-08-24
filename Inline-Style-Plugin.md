@@ -7,5 +7,8 @@ This plugin does not require a lot of design work. It consists of a list of styl
 * Decide the requirements for the list of styles: which styles and in what order?
 
 ## Usability Feeback
-* Issue of "Remove Format" tooltip for the Tx Button
-* Moving the Tx button away from the Bold and Italic buttons
+* Issue of "Remove Format" tooltip for the Tx Button, there is confusion of what the icon meanes
+  * Update the tooltip to say "Remove Styles"
+  * Move to top of menu
+* Differentiate the Tx button from the Bold and Italic (style) buttons, confusion due to icon 
+   * Add at least a separator

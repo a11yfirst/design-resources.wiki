@@ -9,7 +9,7 @@ Purpose is to help orient people to accessible authoring and to the features of 
 
 * What is accessibility and why is it important
 * Heading structure
-* Format versus style menu
+* Format versus Style menus
 * Why link text matters
 * How to create ALT text and long descriptions
 

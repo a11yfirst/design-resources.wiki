@@ -11,8 +11,8 @@ Purpose is to help orient people to accessible authoring and to the features of 
 * Heading structure
 * Format versus style menu
 * Inline style
-* Why link text matter
-* How to create ALT text
+* Why link text matters
+* How to create ALT text and long descriptions
 
 ## Why the editor is different (constrained):
 * Improved compatibility with assistive technology (A11y)

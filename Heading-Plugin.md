@@ -24,6 +24,7 @@ Heading levels should convey consistent structure in the document according to t
 
 #### Appearance
 * Label: `Heading`
+* Tooltip: `Select heading level`
 * To the right of the label: a down arrow to indicate that the button displays a menu when activated
 
 #### Behavior

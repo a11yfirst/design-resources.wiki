@@ -15,6 +15,6 @@ Purpose is to help orient people to accessible authoring and to the features of 
 
 ## Why the editor is different (constrained):
 * Improved compatibility with assistive technology (A11y)
-* Consistency for identifying the branding of the resources
+* Branding consistency through restrictions in format and inline style
 * Improved use of document structure for SEO compatibility
 * Improved document flow and organization for readability

@@ -32,7 +32,7 @@ When the menu button is activated it displays a menu
 ### 2. Menu
 
 #### Menu items
-* `Level 1` or `Level 1 (Reserved for Document Title)` based on configuration
+* `Level 1` or `Level 1 (Reserved for document Title)` based on configuration
 * `Level 2`
 * `Level 3`
 * `Level 4`

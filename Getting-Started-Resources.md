@@ -1,3 +1,15 @@
+## Features
+* Accessibility Important
+* Your actions and knowledge about accessibility have a direct impact on the accessibility of this page you are editing
+* This editor is designed to help you learn and implement accessible documents
+* What features are important for accessibility:
+  * Headings important
+  * Formatting blocks and characters (inline)
+  * Links 
+  * ALT for images
+  * Lists
+  * Tables
+
 ## Ideas
 * Getting started plug-in (dialog)
 * Getting started video

@@ -1,3 +1,7 @@
+## TO DOs
+* Make check mark indicating selected heading bold or possibility bigger
+* Increase contrast of disabled menuitems
+
 ## Overview
 The Heading plugin is rendered as a menu button with a menu that provides the following items:
 

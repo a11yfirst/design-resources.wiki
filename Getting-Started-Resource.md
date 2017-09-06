@@ -1,3 +1,22 @@
+## Getting Started Objectives
+*  Communicate organization values accessibility
+  * What is accessibility
+  * Information access for people with any level of abilities, including people with disabilities
+  * Support assistive technologies
+  * Support operating system built-in accessibility features
+* Communicate that editor will help you achieve organizational goals for accessibility
+* Communicate that editor is different than other editors and what the differences are
+* Set the context
+  * First time user of the editor should read this material
+  * Unobtrusive for other sessions 
+
+## Getting Started Structure/IA
+1. Orientation to Objectives (2 minutes max) 
+2. More information links (at bottom of page)
+
+
+
+
 ## Features
 * Accessibility Important
 * Your actions and knowledge about accessibility have a direct impact on the accessibility of this page you are editing

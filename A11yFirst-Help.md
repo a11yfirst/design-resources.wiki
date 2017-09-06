@@ -1,3 +1,5 @@
+Location in toolbar: First row on the right side
+
 Menu Buttom Label: "A11yFirst ?"
 
 Menu Items

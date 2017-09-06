@@ -29,11 +29,8 @@
   * Lists
   * Tables
 
-## Ideas
-* Getting started plug-in (dialog)
-* Getting started video
-* Web page with standard and a11yFirst editors
-  * This would allow comparison of two editor features
+## Difference in UI
+* "Format" and "Styles" buttons replaces with "Heading", "Block Format" and "Inline Style" buttons
 
 ## Getting Started Topics
 Purpose is to help orient people to accessible authoring and to the features of the A11yFirst plug-ins.
@@ -45,7 +42,7 @@ Purpose is to help orient people to accessible authoring and to the features of 
 * How to create ALT text and long descriptions
 
 ## Why the editor is different (constrained):
-* Improved compatibility with assistive technology (A11y)
+* The published result will have improved compatibility with assistive technology and built-in OS accessibility features (A11y)
 * Branding consistency through restrictions in format and inline style
 * Improved use of document structure for SEO compatibility
 * Improved document flow and organization for readability

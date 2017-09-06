@@ -5,7 +5,7 @@ Menu Items
 * Block Format Button
 * Inline Style Button
 * Link Button (TBA)
---------
-Getting Started
---------
-Accessibility Checker
+* --------
+* Getting Started
+* --------
+* Accessibility Checker

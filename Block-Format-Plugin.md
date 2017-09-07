@@ -22,7 +22,12 @@ This plugin encapsulates various less-common block formats, as opposed to headin
 * `Help` (a11yFirst help plugin with parameter for block format)
 
 #### Behavior
-* If the current context is already formatted as one of the menu options, that menu item should be checked and the `Remove format` item should be enabled. Otherwise, the `Remove format` item should be disabled.
+* These behave as toggle buttons, applying and removing the specific block format for the element with the cursor
+* Toggling a block format off changes the element to:
+  * If the element if not contained in another block element, apply the P element
+  * If the element is in another block element, just remove the block format tag
+* 'Normal Text' removes all block format, changes the element to a P element
+* If an element with cursor is in a or table, this operation does not affect list or table markup
 
 #### Functionality
 

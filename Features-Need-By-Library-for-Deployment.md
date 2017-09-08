@@ -32,6 +32,13 @@
   * Extra line spacing
   * Highlight (colors and border)
 * Paragraph
-  * Hightlight (colors border options)
+  * Highlight (colors border options)
+
+## Library deployment issues
+* Current TinyMCE has a visual and text view of the toolbar
+* For CKEditor implementation
+  * Most people get the default A11yFirst configuration
+  * Power users will get a source view button
+
 
   

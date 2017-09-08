@@ -38,7 +38,11 @@
 * Current TinyMCE has a visual and text view of the toolbar
 * For CKEditor implementation
   * Most people get the default A11yFirst configuration
-  * Power users will get a source view button
-
+  * Power users will get a source view button in addition to other features
+* Dissemination
+  * Wordpress Plug-in
+  * Code dissemination
+     * A plugins directory with only the plug-ins directory
+     * A sample directory with sample implementations and installation and configuration options
 
   

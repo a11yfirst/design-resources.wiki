@@ -16,9 +16,9 @@ The Heading plugin serves as the introduction to the a11yfirst plugins. It is re
 
 The Block Format plugin is a menu button that provides a menu with items that insert block-formatted components such as:
 * Block quotation
-* Code snippet
-* Event
-* Citation
+* Preformatted text
+* Address
+* Normal text (remove all other block formats)
 
 [[Block Format plugin specification | Block Format Plugin]]
 

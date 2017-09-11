@@ -1,4 +1,4 @@
-This wiki contains the design specifications for the CKEditor plugins we are developing. These are divided into the following categories: Block / Inline Plugins, Object Plugins and the A11y Checker.
+This wiki contains the design specifications for the CKEditor plugins we are developing, divided into the following categories: Block / Inline Plugins and Object Plugins.
 
 Please see the [project-resources wiki](https://github.com/a11yfirst/project-resources/wiki) for development-related specifications such as feature requirements and deployment notes.
 

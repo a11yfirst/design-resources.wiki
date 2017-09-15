@@ -3,6 +3,7 @@ This wiki contains the design specifications for the CKEditor plugins we are dev
 Please see the [project-resources wiki](https://github.com/a11yfirst/project-resources/wiki) for development-related specifications such as feature requirements and deployment notes.
 
 ## Design Work Still Needed
+Updated: Fri 15 Sep 2017
 
 ### Format Plugin
 * Finalize the list of menu items

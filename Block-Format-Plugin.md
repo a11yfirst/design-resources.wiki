@@ -27,6 +27,7 @@ This plugin provides access to various less-common block formats, as opposed to 
 * Toggling a block format off changes the element to:
   * If the element if not contained in another block element, apply the P element
   * If the element is in another block element, just remove the block format tag
+* If a menu item is active (the cursor is in a block corresponding to one of the menu items), a checkmark should appear in the left gutter. Potentially, there could be multiple checkmarks when block formats are nested.
 * 'Normal Text' removes all block formats that are active and changes the outermost element to a P element
 * If the element with the cursor is in a list or table, this operation does not affect the containing list or table markup.
 

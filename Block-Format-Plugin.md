@@ -45,11 +45,7 @@ This plugin provides access to various less-common block formats, as opposed to 
 ##### Help
 A11yFirst Help plugin with parameter for block format help
 
-### Resources
-
-* [[Content Templates | http://ckeditor.com/addon/templates]]
-
 ## To Do
 * Reach consensus on the functional pieces of this plugin: What are the menu items and what exactly will each one do?
-* Requirements for `Event`
-* Requirements for `Citation`
+* Requirements for `Preformatted text`
+* Requirements for `Address`

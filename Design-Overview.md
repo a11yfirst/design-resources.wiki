@@ -26,7 +26,7 @@ The Block Format plugin is a menu button that provides a menu with items that in
 
 [[Block Format plugin specification | Block Format Plugin]]
 
-#### Inline Style
+#### Inline Style (a11ystylescombo)
 
 The Inline Style plugin is a "rich combo" button/menu with items that allow the user to apply one or more styles to selected text in the document. Items include:
 * Strong

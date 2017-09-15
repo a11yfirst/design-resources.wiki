@@ -20,7 +20,7 @@ This plugin provides access to various less-common block formats, as opposed to 
 * `Address`
 * `--------`
 * `Normal text`
-* `Help` (A11yFirst Help plugin with parameter for block format)
+* `Help`
 
 #### Behavior
 * With the exception of the Help item, which opens a dialog box, these behave as toggle buttons, applying and removing the specific block format for the element with the cursor.
@@ -39,18 +39,11 @@ This plugin provides access to various less-common block formats, as opposed to 
 * Apply the PRE tag to the context block
 
 ##### Address
-* Custom feature: insert an HTML "snippet" with placeholder text
-* User will edit the document directly by replacing placeholder text with desired content
 
-##### Citation
-* Custom feature: insert an HTML "snippet" with placeholder text
-* User will edit the document directly by replacing placeholder text with desired content
-* Which styles for citations?
+##### Normal text
 
-#### Notes on Event and Citation custom features
-* The custom features for this plugin, namely the Event and Citation menu items, will make use of a mechanism that borrows from the Custom Templates plugin.
-* The "snippet" of HTML that is inserted will be defined
-* HTML snippet will be defined in the `snippets` directory, in a file named `defaults.js`.
+##### Help
+A11yFirst Help plugin with parameter for block format help
 
 ### Resources
 

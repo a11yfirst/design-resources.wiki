@@ -1,10 +1,10 @@
 ## Overview
 
-This plugin encapsulates various less-common block formats, as opposed to headings and lists.
+This plugin provides access to various less-common block formats, as opposed to headings and lists.
 
 ## UI Components
 
-### Block Style Menu Button
+### Block Format Menu Button
 * Label: `Format`
 * Other options for label:
   * Block Format
@@ -19,15 +19,15 @@ This plugin encapsulates various less-common block formats, as opposed to headin
 * `Preformatted text` (PRE element)
 * `Normal Text`(P element)
 * `--------`
-* `Help` (a11yFirst help plugin with parameter for block format)
+* `Help` (A11yFirst Help plugin with parameter for block format)
 
 #### Behavior
-* These behave as toggle buttons, applying and removing the specific block format for the element with the cursor
+* With the exception of the Help item, which opens a dialog box, these behave as toggle buttons, applying and removing the specific block format for the element with the cursor.
 * Toggling a block format off changes the element to:
   * If the element if not contained in another block element, apply the P element
   * If the element is in another block element, just remove the block format tag
 * 'Normal Text' removes all block format, changes the element to a P element
-* If an element with cursor is in a or table, this operation does not affect list or table markup
+* If an element with cursor is in a list or table, this operation does not affect the containing list or table markup.
 
 #### Functionality
 

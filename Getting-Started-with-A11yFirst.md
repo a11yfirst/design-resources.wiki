@@ -6,7 +6,7 @@ The name A11yFirst hints at some of these differences. 'A11y' is shorthand for *
 
 ### Commitment to accessibility
 
-The organization that hosts the A11yFirst editor within its content management system has made a commitment to accessibility because (1) it is right thing to do, and (2) it is required by law. By ~~keeping accessibility in mind~~ following accessibility guidelines when creating public-facing documents, you are fulfilling your role in this commitment.
+The organization that hosts the A11yFirst editor within its content management system has made a commitment to accessibility because (1) it is right thing to do, and (2) it is required by law. By following accessibility guidelines when creating public-facing documents, you are fulfilling your role in this commitment.
 
 ### A11yFirst workflow
 

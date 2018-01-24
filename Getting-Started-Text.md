@@ -22,6 +22,8 @@ Some of the main components within a document that are important for accessibili
 
 * Links — The text component of a link should describe its target, i.e., where you will end up if you follow the link.
 
+* Images — When an image is included within a document, a text alternative (also known as 'alt text') allows screen reader users to obtain a concise description of the image.
+
 * Tables — By using the table feature to organize tabular data, assistive technologies can help users of assistive technologies navigate and understand the data.
 
 ## A different way of thinking

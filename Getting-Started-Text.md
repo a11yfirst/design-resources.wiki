@@ -1,0 +1,31 @@
+# Getting Started with A11yFirst
+
+## What is A11yFirst?
+
+Before you begin using the A11yFirst editor, it is important to know what makes it different from other editors.
+
+The name A11yFirst hints at some of these differences. A11y is shorthand for accessibility (a + 11 letters + y), and accessibility in the context of document authoring is about making the information that documents contain accessible to everyone, including people with disabilities.
+
+The organization that hosts the A11yFirst editor within its content management system has made a commitment to accessibility because (1) it is right thing to do, and (2) it is required by law. By keeping accessibility in mind when creating public-facing documents, you are fulfilling your role in this commitment.
+
+## A11yFirst workflow
+
+The second part of the name A11yFirst refers to putting accessibility first in the workflow or process of content authoring. As much as possible, the editor attempts to guide you in making the right choices that optimize accessibility.
+
+## Document accessibility
+
+The following is a list of the components within a document that are important for accessibility:
+
+* Headings -- These provide titles for the sections and subsections of content within your document, as well as a title for the document itself.
+
+* Lists -- By using the list feature, the items in a list are grouped together and information about the grouping can be conveyed to users of assistive technologies.
+
+* Links -- The text component of a link should describe its target, i.e., where you will end up if you follow the link.
+
+* Tables -- By using the table feature to organize tabular data, assistive technologies can help users of assistive technologies navigate and understand the data.
+
+## A different way of thinking
+
+The way you think about the process or workflow of creating and editing documents can make a huge difference in whether the end result, your finished document, is accessible.
+
+Rather than thinking about stylistic considerations such as font size and colors first, if you make the structure of your document a primary consideration, by breaking it down into sections and subsections, each with a meaningful title, you will end up with a document that will be easier for all users to navigate and understand, including people with disabilities.

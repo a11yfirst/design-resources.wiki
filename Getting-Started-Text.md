@@ -14,7 +14,7 @@ The second part of the name A11yFirst refers to putting accessibility first in t
 
 ## Document accessibility
 
-The following is a list of the components within a document that are important for accessibility:
+A few of the primary components within a document that are important for accessibility are:
 
 * Headings — These provide titles for the sections and subsections of content within your document, as well as a title for the document itself.
 

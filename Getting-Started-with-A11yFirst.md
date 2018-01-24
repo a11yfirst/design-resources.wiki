@@ -24,7 +24,7 @@ Some of the main components within a document that are important for accessibili
 
 * Images — When an image is included within a document, a text alternative (also known as 'alt text') allows screen reader users to obtain a concise description of the image.
 
-* Tables — By using the table feature to organize tabular data, users of assistive technologies gain the ability to easily navigate and understand structural relationships within the data.
+* Tables — By using the table feature to organize tabular data and provide row and column headers, users of assistive technologies gain the ability to easily navigate and understand structural relationships within the data.
 
 ## A different way of thinking
 

@@ -16,13 +16,13 @@ The second part of the name A11yFirst refers to putting accessibility first in t
 
 The following is a list of the components within a document that are important for accessibility:
 
-* Headings -- These provide titles for the sections and subsections of content within your document, as well as a title for the document itself.
+* Headings — These provide titles for the sections and subsections of content within your document, as well as a title for the document itself.
 
-* Lists -- By using the list feature, the items in a list are grouped together and information about the grouping can be conveyed to users of assistive technologies.
+* Lists — By using the list feature, the items in a list are grouped together and information about the grouping can be conveyed to users of assistive technologies.
 
-* Links -- The text component of a link should describe its target, i.e., where you will end up if you follow the link.
+* Links — The text component of a link should describe its target, i.e., where you will end up if you follow the link.
 
-* Tables -- By using the table feature to organize tabular data, assistive technologies can help users of assistive technologies navigate and understand the data.
+* Tables — By using the table feature to organize tabular data, assistive technologies can help users of assistive technologies navigate and understand the data.
 
 ## A different way of thinking
 

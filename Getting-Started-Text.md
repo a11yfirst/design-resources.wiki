@@ -28,4 +28,4 @@ The following is a list of the components within a document that are important f
 
 The way you think about the process or workflow of creating and editing documents can make a huge difference in whether the end result, your finished document, is accessible.
 
-Rather than thinking about stylistic considerations such as font size and colors first, if you make the structure of your document a primary consideration, by breaking it down into sections and subsections, each with a meaningful title, you will end up with a document that will be easier for all users to navigate and understand, including people with disabilities.
+For example, rather than thinking about stylistic considerations such as font sizes and colors first, if you make the structure of your document a primary consideration, by breaking it down into sections and subsections, and giving each of these a meaningful title, you will end up with a document that will be easier for all users to navigate and understand, including people with disabilities.

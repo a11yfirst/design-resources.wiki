@@ -1,8 +1,8 @@
 ## What is A11yFirst?
 
-Before you begin using the A11yFirst editor, it is important to know what makes it different from other editors.
+Before you begin using the A11yFirst editor, it is important to know what makes it different from other editors. The name A11yFirst hints at some of these differences.
 
-The name A11yFirst hints at some of these differences. 'A11y' is shorthand for *accessibility* (*a* + 11 letters + *y*), and accessibility in the context of document authoring is about making the information that documents contain perceivable and understandable by everyone, including people with disabilities.
+'A11y' is shorthand for *accessibility* (*a* + 11 letters + *y*), and accessibility in the context of document authoring is about making the information that documents contain perceivable and understandable by everyone, including people with disabilities.
 
 ### Commitment to accessibility
 

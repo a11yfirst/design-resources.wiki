@@ -2,7 +2,7 @@
 
 Before you begin using the A11yFirst editor, it is important to know what makes it different from other editors. The name A11yFirst hints at some of these differences.
 
-'A11y' is shorthand for *accessibility* (*a* + 11 letters + *y*), and accessibility in the context of document authoring is about making the information that documents contain perceivable and understandable by everyone, including people with disabilities.
+‘A11y’ is shorthand for *accessibility* (*a* + 11 letters + *y*), and accessibility in the context of document authoring is about making the information that documents contain perceivable and understandable by everyone, including people with disabilities.
 
 ### Commitment to accessibility
 
@@ -22,7 +22,7 @@ Some of the main components within a document that are important for accessibili
 
 * Links — The text component of a link should describe its target, i.e., where you will end up if you follow the link.
 
-* Images — When an image is included within a document, a text alternative (also known as 'alt text') allows screen reader users to obtain a concise description of the image.
+* Images — When an image is included within a document, a text alternative (also known as ‘alt text’) allows screen reader users to obtain a concise description of the image.
 
 * Tables — By using the table feature to organize tabular data and provide row and column headers, users of assistive technologies gain the ability to easily navigate and understand structural relationships within the data.
 

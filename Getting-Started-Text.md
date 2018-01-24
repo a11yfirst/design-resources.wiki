@@ -28,6 +28,6 @@ Some of the main components within a document that are important for accessibili
 
 ## A different way of thinking
 
-The way you think about the process or workflow of creating and editing documents can make a huge difference in whether the end result, your finished document, is accessible.
+The way you think about the process or workflow of creating and editing documents can make a significant difference in whether the end result, your finished document, is accessible.
 
 For example, rather than thinking about stylistic considerations such as font sizes and colors first, if you make the structure of your document a primary consideration, by breaking it down into sections and subsections and giving each of these a meaningful title, you will end up with a document that will be easier for all users to navigate and understand, including people with disabilities.

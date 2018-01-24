@@ -4,13 +4,17 @@
 
 Before you begin using the A11yFirst editor, it is important to know what makes it different from other editors.
 
-The name A11yFirst hints at some of these differences. 'A11y' is shorthand for accessibility ('a' + 11 letters + 'y'), and accessibility in the context of document authoring is about making the information that documents contain accessible to everyone, including people with disabilities.
+### A11y = Accessibility
 
-The organization that hosts the A11yFirst editor within its content management system has made a commitment to accessibility because (1) it is right thing to do, and (2) it is required by law. By keeping accessibility in mind when creating public-facing documents, you are fulfilling your role in this commitment.
+The name A11yFirst hints at some of these differences. 'A11y' is shorthand for accessibility ('a' + 11 letters + 'y'), and accessibility in the context of document authoring is about making the information that documents contain accessible to everyone, including people with disabilities.
 
 ### A11yFirst workflow
 
 The second part of the name A11yFirst refers to putting accessibility first in the workflow or process of content authoring. As much as possible, the editor attempts to guide you in making the right choices that optimize accessibility.
+
+### Your role
+
+The organization that hosts the A11yFirst editor within its content management system has made a commitment to accessibility because (1) it is right thing to do, and (2) it is required by law. By keeping accessibility in mind when creating public-facing documents, you are fulfilling your role in this commitment.
 
 ## Document accessibility
 

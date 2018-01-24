@@ -1,5 +1,3 @@
-# Getting Started with A11yFirst
-
 ## What is A11yFirst?
 
 Before you begin using the A11yFirst editor, it is important to know what makes it different from other editors.

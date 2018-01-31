@@ -10,9 +10,10 @@ Your organization, by hosting the A11yFirst editor within its content management
 
 By following accessibility guidelines when creating public-facing documents, you are fulfilling your role in this commitment.
 
-[//]: <> ### A11yFirst workflow
+<!--### A11yFirst workflow
 
-[//]: <> The second part of the name A11yFirst refers to putting accessibility first in the workflow or process of content authoring. As much as possible, the editor attempts to guide you in making the right choices for optimizing accessibility.
+The second part of the name A11yFirst refers to putting accessibility first in the workflow or process of content authoring. As much as possible, the editor attempts to guide you in making the right choices for optimizing accessibility.
+-->
 
 ## Document accessibility
 

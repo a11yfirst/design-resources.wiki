@@ -21,7 +21,7 @@ Also, CKEditor doesn't validate the Display Text field contents, and warn about 
 * If `Display Text` is invalid (e.g. `More`) and user clicks dialog's `OK` button, display a warning dialog that indicates that the field contents should be replaced by text that better describes the target of the link, and set the focus to the `Display Text` field with current text selected.
 * Add a checkbox below the URL field: `Use URL as Display Text`
 
-* If user clicks the dialog's `OK`
+## Previous design ideas
 
 The modification we are proposing is to check for an empty Display Text field in the Link dialog, and when detected, warn the user with a Warning dialog that contains the following:
 

@@ -6,7 +6,7 @@ Before you begin using the A11yFirst editor, it is important to know what makes 
 
 ### Commitment to accessibility
 
-Your organization, by hosting the A11yFirst editor within its content management system, has made a commitment to accessibility because (1) it enables people with vision, hearing, learning and other disabilities to use web information and communication technologies and (2) it is required by law.
+Your organization, by hosting the A11yFirst editor within its content management system, has made a commitment to accessibility because (1) it removes barriers that people with visual, auditory, learning and other disabilities may experience in their use of web information and communication technologies and (2) it is required by law.
 
 By following accessibility guidelines when creating public-facing documents, you are fulfilling your role in this commitment.
 

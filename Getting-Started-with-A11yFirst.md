@@ -23,7 +23,7 @@ Some of the main components within a document that are important for accessibili
 
 * Lists — By using the list feature, the items in a list are grouped together and information about the grouping can be conveyed to users of assistive technologies.
 
-* Links — The text component of a link should describe its target, i.e., the web site, page or page section that will be displayed if you activate the link.
+* Links — The text component of a link should describe its target, i.e., the web site, page or section that will be displayed if you activate the link.
 
 * Images — When an image is included within a document, a text alternative (also known as ‘alt text’) allows screen reader users to obtain a concise description of the image.
 

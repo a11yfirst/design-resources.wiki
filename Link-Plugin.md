@@ -54,8 +54,8 @@ Note: CKEditor has an Advanced tab in its Link dialog that we will not use.
 |*empty* | *empty* | Checked | Prompt for URL |  |
 |`Test` | *empty* | Checked | Prompt for URL |  |
 |`test.org` | `test.org` | Unchecked | Prompt display text can't be URL |  |
-|`Test` | `test.org` | Unchecked | Insert link in page |  |
-|`test.org` | `test.org` | Checked | Insert link in page | Should the Display Text be updated to the URL or should the Display Text be used even though it is not the URL to create the link? |
+|`Test` | `test.org` | Unchecked | Insert link in page | Should the Display Text be updated to the URL or should the Display Text be used even though it is not the URL to create the link? |
+|`test.org` | `test.org` | Checked | Insert link in page |  |
 |*empty* | `test.org` | Checked | Insert link in page |  |
 |`Test` | `test.org` | Checked | Insert link in page |  |
 

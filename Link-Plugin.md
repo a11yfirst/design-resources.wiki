@@ -59,3 +59,17 @@ Note: CKEditor has an Advanced tab in its Link dialog that we will not use.
 |*empty* | `test.org` | Checked | Insert link in page |
 |`Test` | `test.org` | Checked | Insert link in page |
 
+## Test Conditions for Link Type is E-mail
+|Display Text | E-Mail Address | Use E-Mail Address as Display Text | Action |
+|------------ | -------------- | ----------------------- | ------ |
+|*empty* | *empty* | Unchecked | Prompt for display text |
+|*empty* | `test@test.org` | Unchecked | Prompt for display test |
+|`Test` | *empty* | Unchecked | Prompt for e-mail address |
+|*empty* | *empty* | Checked | Prompt for e-mail address |
+|`Test` | *empty* | Checked | Prompt for e-mail address |
+|`test@test.org` | `test@test.org` | Unchecked | Prompt display text can't be e-mail address |
+|`Test` | `test.org` | Unchecked | Insert link in page |
+|`test@test.org` | `test@test.org` | Checked | Insert link in page |
+|*empty* | `test@test.org` | Checked | Insert link in page |
+|`Test` | `test@test.org` | Checked | Insert link in page |
+

@@ -45,17 +45,17 @@ Note: CKEditor has an Advanced tab in its Link dialog that we will not use.
 * People ignored
 * People thought there was going to be some "magical" fix when the selected the "improve" option
 
-## Test Conditions
-|Link Type | Display Text | URL | Use URL as DT | Use E-Mail as DT | Action |
-|--------- | ------------ | --- | ------------- | ---------------- | ------ |
-|URL | *empty* | *empty* | Unchecked | *don't care* | Prompt for display text |
-|URL | *empty* | `test.org` | Unchecked | *don't care* | Prompt for display test |
-|URL | `Test` | *empty* | Unchecked | *don't care* | Prompt for URL |
-|URL | *empty* | *empty* | Checked | *don't care* | Prompt for URL |
-|URL | `Test` | *empty* | Checked | *don't care* | Prompt for URL |
-|URL | `test.org` | `test.org` | Unchecked | *don't care* | Prompt display text can't be URL |
-|URL | `Test` | `test.org` | Unchecked | *don't care* | Insert link in page |
-|URL | `test.org` | `test.org` | Checked | *don't care* | Insert link in page |
-|URL | *empty* | `test.org` | Checked | *don't care* | Insert link in page |
-|URL | `Test` | `test.org` | Checked | *don't care* | Insert link in page |
+## Test Conditions for Link Type is URL
+|Display Text | URL | Use URL as Display Text | Action |
+|------------ | --- | ------------- | ---------------- | ------ |
+|*empty* | *empty* | Unchecked | Prompt for display text |
+|*empty* | `test.org` | Unchecked | Prompt for display test |
+|`Test` | *empty* | Unchecked | Prompt for URL |
+|*empty* | *empty* | Checked | Prompt for URL |
+|`Test` | *empty* | Checked | Prompt for URL |
+|`test.org` | `test.org` | Unchecked | Prompt display text can't be URL |
+|`Test` | `test.org` | Unchecked | Insert link in page |
+|`test.org` | `test.org` | Checked | Insert link in page |
+|*empty* | `test.org` | Checked | Insert link in page |
+|`Test` | `test.org` | Checked | Insert link in page |
 

@@ -47,7 +47,7 @@ Note: CKEditor has an Advanced tab in its Link dialog that we will not use.
 
 ## Test Conditions for Link Type is URL
 |Display Text | URL | Use URL as Display Text | Action |
-|------------ | --- | ------------- | ---------------- | ------ |
+|------------ | --- | ----------------------- | ------ |
 |*empty* | *empty* | Unchecked | Prompt for display text |
 |*empty* | `test.org` | Unchecked | Prompt for display test |
 |`Test` | *empty* | Unchecked | Prompt for URL |

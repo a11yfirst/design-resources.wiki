@@ -46,30 +46,30 @@ Note: CKEditor has an Advanced tab in its Link dialog that we will not use.
 * People thought there was going to be some "magical" fix when the selected the "improve" option
 
 ## Test Conditions for Link Type is URL
-|Display Text | URL | Use URL as Display Text | Action |
-|------------ | --- | ----------------------- | ------ |
-|*empty* | *empty* | Unchecked | Prompt for display text |
-|*empty* | `test.org` | Unchecked | Prompt for display test |
-|`Test` | *empty* | Unchecked | Prompt for URL |
-|*empty* | *empty* | Checked | Prompt for URL |
-|`Test` | *empty* | Checked | Prompt for URL |
-|`test.org` | `test.org` | Unchecked | Prompt display text can't be URL |
-|`Test` | `test.org` | Unchecked | Insert link in page |
-|`test.org` | `test.org` | Checked | Insert link in page |
-|*empty* | `test.org` | Checked | Insert link in page |
-|`Test` | `test.org` | Checked | Insert link in page |
+|Display Text | URL | Use URL as Display Text | Action | Question |
+|------------ | --- | ----------------------- | ------ | -------- |
+|*empty* | *empty* | Unchecked | Prompt for display text |  |
+|*empty* | `test.org` | Unchecked | Prompt for display test |  |
+|`Test` | *empty* | Unchecked | Prompt for URL |  |
+|*empty* | *empty* | Checked | Prompt for URL |  |
+|`Test` | *empty* | Checked | Prompt for URL |  |
+|`test.org` | `test.org` | Unchecked | Prompt display text can't be URL |  |
+|`Test` | `test.org` | Unchecked | Insert link in page |  |
+|`test.org` | `test.org` | Checked | Insert link in page | Should the Display Text be updated to the URL or should the Display Text be used even though it is not the URL to create the link? |
+|*empty* | `test.org` | Checked | Insert link in page |  |
+|`Test` | `test.org` | Checked | Insert link in page |  |
 
 ## Test Conditions for Link Type is E-mail
-|Display Text | E-Mail Address | Use E-Mail Address as Display Text | Action |
-|------------ | -------------- | ----------------------- | ------ |
-|*empty* | *empty* | Unchecked | Prompt for display text |
-|*empty* | `test@test.org` | Unchecked | Prompt for display test |
-|`Test` | *empty* | Unchecked | Prompt for e-mail address |
-|*empty* | *empty* | Checked | Prompt for e-mail address |
-|`Test` | *empty* | Checked | Prompt for e-mail address |
-|`test@test.org` | `test@test.org` | Unchecked | Prompt display text can't be e-mail address |
-|`Test` | `test.org` | Unchecked | Insert link in page |
-|`test@test.org` | `test@test.org` | Checked | Insert link in page |
-|*empty* | `test@test.org` | Checked | Insert link in page |
-|`Test` | `test@test.org` | Checked | Insert link in page |
+|Display Text | E-Mail Address | Use E-Mail Address as Display Text | Action | Question |
+|------------ | -------------- | ---------------------------------- | ------ | -------- |
+|*empty* | *empty* | Unchecked | Prompt for display text |  |
+|*empty* | `test@test.org` | Unchecked | Prompt for display test |  |
+|`Test` | *empty* | Unchecked | Prompt for e-mail address |  |
+|*empty* | *empty* | Checked | Prompt for e-mail address |  |
+|`Test` | *empty* | Checked | Prompt for e-mail address |  |
+|`test@test.org` | `test@test.org` | Unchecked | Prompt display text can't be e-mail address |  |
+|`Test` | `test.org` | Unchecked | Insert link in page | Should the Display Text be updated to the E-mail address or should the Display Text be used even though it is not the e-mail address to create the link? |
+|`test@test.org` | `test@test.org` | Checked | Insert link in page |  |
+|*empty* | `test@test.org` | Checked | Insert link in page |  |
+|`Test` | `test@test.org` | Checked | Insert link in page |  |
 

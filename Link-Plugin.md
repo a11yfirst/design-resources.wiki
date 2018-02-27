@@ -52,10 +52,10 @@ Note: CKEditor has an Advanced tab in its Link dialog that we will not use.
 |URL | *empty* | `test.org` | Unchecked | *don't care* | Prompt for display test |
 |URL | `Test` | *empty* | Unchecked | *don't care* | Prompt for URL |
 |URL | *empty* | *empty* | Checked | *don't care* | Prompt for URL |
+|URL | `Test` | *empty* | Checked | *don't care* | Prompt for URL |
+|URL | `test.org` | `test.org` | Unchecked | *don't care* | Prompt display text can't be URL |
 |URL | `Test` | `test.org` | Unchecked | *don't care* | Insert link in page |
 |URL | `test.org` | `test.org` | Checked | *don't care* | Insert link in page |
-|URL | `test.org` | `test.org` | Unchecked | *don't care* | Prompt display text can't be URL |
-|URL | *empty* | `test.org` | Checked | *don't care* | Prompt for display test |
-|URL | `Test` | *empty* | Checked | *don't care* | Prompt for URL |
+|URL | *empty* | `test.org` | Checked | *don't care* | Insert link in page |
 |URL | `Test` | `test.org` | Checked | *don't care* | Insert link in page |
 

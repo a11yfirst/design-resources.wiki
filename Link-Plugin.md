@@ -50,4 +50,4 @@ Note: CKEditor has an Advanced tab in its Link dialog that we will not use.
 |--------- | ------------ | --- | ------------- | ---------------- | ------ |
 |URL | Empty | Empty | unchecked | don't care | Prompt for display text |
 |URL | Content | Empty | unchecked | don't care | Prompt for URL |
-|URL | `empty` | Content | unchecked | don't care | Prompt for URL |
+|URL | **empty** | Content | unchecked | don't care | Prompt for URL |

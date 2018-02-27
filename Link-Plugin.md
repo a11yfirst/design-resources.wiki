@@ -44,3 +44,8 @@ Note: CKEditor has an Advanced tab in its Link dialog that we will not use.
 ## Feedback from usability testing
 * People ignored
 * People thought there was going to be some "magical" fix when the selected the "improve" option
+
+## Test Conditions
+|Link Type | Display Text | URL | Use URL as DT | Use E-Mail as DT | Action |
+|--------- | ------------ | --- | ------------- | ---------------- | ------ |
+|URL | Empty | Empty | unchecked | * | Prompt for display text |

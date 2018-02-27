@@ -48,4 +48,6 @@ Note: CKEditor has an Advanced tab in its Link dialog that we will not use.
 ## Test Conditions
 |Link Type | Display Text | URL | Use URL as DT | Use E-Mail as DT | Action |
 |--------- | ------------ | --- | ------------- | ---------------- | ------ |
-|URL | Empty | Empty | unchecked | * | Prompt for display text |
+|URL | Empty | Empty | unchecked | don't care | Prompt for display text |
+|URL | Content | Empty | unchecked | don't care | Prompt for URL |
+|URL | `empty` | Content | unchecked | don't care | Prompt for URL |

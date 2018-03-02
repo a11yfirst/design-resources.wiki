@@ -77,10 +77,8 @@ Note: CKEditor has an Advanced tab in its Link dialog that we will not use.
 
 If Display Text content matches the URL content, prompt user with warning:
 
-BEGIN DIALOG MESSAGE
 For accessibility reasons the URL is considered a poor choice as the Display Text for the link.
 Are you sure you want to continue?
-END DIALOG MESSAGE
 
 Buttons: OK and Cancel
 

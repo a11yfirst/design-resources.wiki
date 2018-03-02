@@ -73,3 +73,16 @@ Note: CKEditor has an Advanced tab in its Link dialog that we will not use.
 |*empty* | `test@test.org` | Checked | Insert link in page |  |
 |`Test` | `test@test.org` | Checked | Insert link in page |  |
 
+## Logic for Link Dialog from Meeting on Fri, 2 March 2018
+
+If Display Text content matches the URL content, prompt user with warning:
+
+BEGIN DIALOG MESSAGE
+For accessibility reasons the URL is considered a poor choice as the Display Text for the link.
+Are you sure you want to continue?
+END DIALOG MESSAGE
+
+Buttons: OK and Cancel
+
+OK: dismiss alert dialog and Link dialog and insert the link
+Cancel: dismiss alert dialog and set focus to Display Text (with content selected) in the Link dialog

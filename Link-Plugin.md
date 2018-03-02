@@ -82,5 +82,5 @@ Are you sure you want to continue?
 
 Buttons: OK and Cancel
 
-OK: dismiss alert dialog and Link dialog and insert the link
-Cancel: dismiss alert dialog and set focus to Display Text (with content selected) in the Link dialog
+* OK: dismiss alert dialog and Link dialog and insert the link
+* Cancel: dismiss alert dialog and set focus to Display Text (with content selected) in the Link dialog

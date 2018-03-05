@@ -69,15 +69,9 @@ Note: CKEditor has an Advanced tab in its Link dialog that we will not use.
 |*empty* | None defined in page | Prompt no anchors on page |  |
 |`Test` | None defined in page | Prompt no anchors on page |  |
 |*empty* | Anchors defined, none selected | Prompt for display text |  |
-|`Test` | Anchors defined, none selected | Prompt for anchor |  |
+|`Test` | Anchors defined, none selected | ??? |  |
 |*empty* | Anchors defined, one selected | Prompt for display text |  |
 |`Test` | Anchors defined, one selected | Insert link into page |  |
-
-|*empty* |anchor selected | Prompt for display test |  |
-|`Test` | *empty* | Prompt for e-mail address |  |
-|`test@test.org` | `test@test.org`  | Confirm display text will be e-mail address and insert link into page, else focus display text box |  |
-|`Test` | `test.org` | Unchecked | Insert link in page |  |
-
 
 ## Logic for Link Dialog from Meeting on Fri, 2 March 2018
 

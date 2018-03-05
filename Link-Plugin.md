@@ -64,10 +64,16 @@ Note: CKEditor has an Advanced tab in its Link dialog that we will not use.
 |`Test` | `test.org` | Unchecked | Insert link in page |  |
 
 ## Test Conditions for Link Type is Anchor
-|Display Text | E-Mail Address | Action | Comments |
+|Display Text | Anchors | Action | Comments |
 |------------ | -------------- |  ------ | -------- |
-|*empty* | *empty* | Prompt for display text |  |
-|*empty* | `test@test.org` | Prompt for display test |  |
+|*empty* | None defined in page | Prompt no anchors on page |  |
+|`Test` | None defined in page | Prompt no anchors on page |  |
+|*empty* | Anchors defined, none selected | Prompt for display text |  |
+|`Test` | Anchors defined, none selected | Prompt for anchor |  |
+|*empty* | Anchors defined, one selected | Prompt for display text |  |
+|`Test` | Anchors defined, one selected | Insert link into page |  |
+
+|*empty* |anchor selected | Prompt for display test |  |
 |`Test` | *empty* | Prompt for e-mail address |  |
 |`test@test.org` | `test@test.org`  | Confirm display text will be e-mail address and insert link into page, else focus display text box |  |
 |`Test` | `test.org` | Unchecked | Insert link in page |  |

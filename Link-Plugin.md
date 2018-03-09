@@ -69,7 +69,7 @@ Note: CKEditor has an Advanced tab in its Link dialog that we will not use.
 |*empty* | None defined in page | Prompt no anchors on page |  |
 |`Test` | None defined in page | Prompt no anchors on page |  |
 |*empty* | Anchors defined, none selected | Prompt for display text |  |
-|`Test` | Anchors defined, none selected | ??? |  |
+|`Test` | Anchors defined, none selected | "No anchors available in the document" -> move focus to name field |  |
 |*empty* | Anchors defined, one selected | Prompt for display text |  |
 |`Test` | Anchors defined, one selected | Insert link into page |  |
 

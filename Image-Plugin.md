@@ -43,6 +43,11 @@ This plug-in used the ```afterInsertHTML``` event to detect where an image eleme
 * Cancel Button (no modifications to the IMG element)
 * OK Button (makes changes to the IMG element ALT text)
 
+## Options for a11yimage2 plugin
 
+|Image Type | Alt Text | LOD | Caption | Caption as Alt Text | Frequency |
+|---------- | -------- | --- | ------- | ------------------- | --------- |
+| Simple    | Yes      | no  | no      | -                   | high      |
+| Complex   | Yes      | Yes | no      | -                   | medium    |
 
 

@@ -45,9 +45,12 @@ This plug-in used the ```afterInsertHTML``` event to detect where an image eleme
 
 ## Options for a11yimage2 plugin
 
-|Image Type | Alt Text | LOD | Caption | Caption as Alt Text | Frequency |
-|---------- | -------- | --- | ------- | ------------------- | --------- |
-| Simple    | Yes      | no  | no      | -                   | high      |
-| Complex   | Yes      | Yes | no      | -                   | medium    |
+|Image Type | Alt Text | LOD | Caption | Caption as Alt Text | Usage Freq |
+|---------- | -------- | --- | ------- | ------------------- | ---------- |
+| Simple    | Yes      | no  | no      | -                   | high       |
+| Simple    | Yes      | no  | Yes     | no                  | high       |
+| Simple    | no       | no  | Yes     | Yes                 | high       |
+| Complex   | Yes      | Yes | no      | -                   | medium     |
+| Complex   | Yes      | Yes | Yes     | -                   | medium     |
 
 

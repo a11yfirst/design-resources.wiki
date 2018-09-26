@@ -43,16 +43,24 @@
     * Lucy Chang
     * Mark McCarthy
     * Jemma Ku
+    * John Laskowski
 1. Development
-  * Jon Gunderson
-  * Nick Hoyt
-* Usability testing
-  * Dena Strong
-  * Lucy Chang
-  * Jon Gunderson
-  * Nick Hoyt 
-  * Mark McCarthy
-* WordPress integration
-* Drupal integration
-* Moodle integration
+    * Jon Gunderson
+    * Nick Hoyt
+1. Usability testing
+    * Dena Strong
+    * Lucy Chang
+    * Jon Gunderson
+    * Nick Hoyt 
+    * Mark McCarthy
+    * John Laskowski
+1. WordPress Integration
+    * Robert Slater 
+    * Nick Hoyt
+    * Jon Gunderson
+    * John Laskowski
+1. Drupal integration
+    * Jon Gunderson
+    * Nick Hoyt
+1. Moodle integration
 

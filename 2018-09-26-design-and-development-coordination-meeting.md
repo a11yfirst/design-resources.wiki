@@ -62,5 +62,14 @@
 1. Drupal integration
     * Jon Gunderson
     * Nick Hoyt
+    * Keith Hays (Technology Services)
+    * John Barclay (Extension)
+    * Jed Willard (College of ACES)
+    * Nate Baxley (LAS)
 1. Moodle integration
-
+    * Jon Gunderson
+    * Nick Hoyt
+    * Kotas 
+    * LAS 
+    * Matt Beth (iSchool)
+    * Jarret Gengler (iSchool)

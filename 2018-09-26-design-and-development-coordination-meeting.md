@@ -29,3 +29,14 @@
 1. Moodle Plug-in
     * Develop a plug-in for Moodle (LAS runs campus server)
 
+## Organization Structure
+
+### Monthly Meetings
+* 3rd or 4th Wednesday @ 3:00 Central Time
+* Will have room and online option
+* Coordination Meeting on design, development, implementation and usability testing
+
+### Implementation Subgroups
+* WordPress integration
+* Drupal integration
+* Moodle integration

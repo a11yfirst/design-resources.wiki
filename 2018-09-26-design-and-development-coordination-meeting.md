@@ -1,11 +1,11 @@
 ## Present
-* Nick Hoyt
-* Jemma Ku
-* Dena Slater
-* Mark McCarthy
-* Robert Slater
-* Jon Gunderson
-* John Laskowski
+* Nick Hoyt, University of Illinois
+* Jemma Ku, University of Illinois
+* Dena Slater, University of Illinois
+* Mark McCarthy, University of Illinois
+* Robert Slater, University of Illinois
+* Jon Gunderson, University of Illinois
+* John Laskowski, University of Illinois
 
 ## Agenda
 1. Organization Structure

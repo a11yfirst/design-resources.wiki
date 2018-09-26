@@ -85,5 +85,15 @@
 * People looking for "alt" or "hover" text were looking for those words
 
 ## A11yFirst for the library
-    * Option 1: Build Plug-in for CKEditor
-    * Option 2: Port a11yFirst to TinyMCE and use existing
+* Long term need to port to TinyMCE
+* Library options:
+    * Option 1: Build a on off for the Library using CKEditor
+    * Option 2: Wait for TinyMCE version
+* Coding for the day
+  * Nick Hoyt
+  * Robert Slater
+  * Jon Gunderson
+  * Jemma Ku
+  * Dena Strong (Project Manger)
+  * Library developer
+  * Expert modifying the default editor (Pixo) 

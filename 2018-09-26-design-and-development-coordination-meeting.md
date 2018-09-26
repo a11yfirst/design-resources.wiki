@@ -79,4 +79,11 @@
 * Mark McCarthy and Jemma Ku will maintain the website
 * Need to meet to discuss changes
 
-## 
+## Usability Testing Update
+* Users are pretty happy
+* Improve landing on help topics
+* People looking for "alt" or "hover" text were looking for those words
+
+## A11yFirst for the library
+    * Option 1: Build Plug-in for CKEditor
+    * Option 2: Port a11yFirst to TinyMCE and use existing

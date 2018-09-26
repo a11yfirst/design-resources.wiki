@@ -96,4 +96,4 @@
   * Jemma Ku
   * Dena Strong (Project Manger)
   * Library developer
-  * Expert modifying the default editor (Pixo) 
+  * Expert modifying the default editor and the "WordPress Media Library" (Pixo) 

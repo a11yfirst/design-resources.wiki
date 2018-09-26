@@ -31,12 +31,28 @@
 
 ## Organization Structure
 
-### Monthly Meetings
+### Monthly Coordination Meetings
 * 3rd or 4th Wednesday @ 3:00 Central Time
 * Will have room and online option
 * Coordination Meeting on design, development, implementation and usability testing
 
 ### Implementation Subgroups
+1. Design
+    * Jon Gunderson
+    * Nick Hoyt
+    * Lucy Chang
+    * Mark McCarthy
+    * Jemma Ku
+1. Development
+  * Jon Gunderson
+  * Nick Hoyt
+* Usability testing
+  * Dena Strong
+  * Lucy Chang
+  * Jon Gunderson
+  * Nick Hoyt 
+  * Mark McCarthy
 * WordPress integration
 * Drupal integration
 * Moodle integration
+

@@ -69,7 +69,14 @@
 1. Moodle integration
     * Jon Gunderson
     * Nick Hoyt
-    * Kotas 
+    * Kostas (LAS)
     * LAS 
     * Matt Beth (iSchool)
     * Jarret Gengler (iSchool)
+
+## Website
+* Move website to CPanel
+* Mark McCarthy and Jemma Ku will maintain the website
+* Need to meet to discuss changes
+
+## 

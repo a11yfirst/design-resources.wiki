@@ -1,0 +1,31 @@
+## Present
+* Nick Hoyt
+* Jemma Ku
+* Dena Slater
+* Mark McCarthy
+* Robert Slater
+* Jon Gunderson
+* John Laskowski
+
+## Agenda
+1. Organization Structure
+    * Monthly coordination meeting to discuss progress and issues
+        * Design, development and user testing group
+        * Online meetings
+        * Advertise the meeting on listservs
+    * Implementation Subgroups
+        * WordPress integration
+        * Drupal integration
+        * Moodle integration
+1. Updating Website
+1. Usability feedback on current a11yFirst prototype
+1. A11yFirst for the library
+    * Option 1: Build Plug-in for CKEditor
+    * Option 2: Port a11yFirst to TinyMCE and use existing
+1. Drupal Plug-in
+    * CKEditor is an option in Drupal 7 and 8
+    * Create a separate group for working on Drupal integration
+    * Who on campus could contribute to Drupal plug-in development
+1. Moodle Plug-in
+    * Develop a plug-in for Moodle (LAS runs campus server)
+
